@@ -1,0 +1,114 @@
+body{
+    
+}
+ul
+{
+    color: oklab(86.265% -0.21955 0.15565);
+    display: flex;
+}
+
+li{
+    list-style: none;
+    margin-right: 10px;
+
+}
+
+h2{
+    color: oklab(86.265% -0.21955 0.15565);
+    padding-right: 75%;
+}
+button{
+    color: rgb(254, 255, 254);
+    padding-left: 0%;
+    background-color: rgb(26, 121, 14);
+    border-radius: 8px;
+    border: solid rgb(31, 136, 18) 2px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    
+
+
+}
+
+header{
+    display: flex;
+    align-items: center;
+
+}
+
+.link{
+    text-decoration: none;
+    color: oklab(86.265% -0.21955 0.15565);
+    font-weight: 700;
+    font-size: large;
+}
+
+#whtsap-btn{
+    text-decoration: none;
+    color: oklab(98.935% -0.01446 0.00786);
+    font-weight: 700;
+    font-size: large;
+    align-items: center
+}
+
+#whatsapp{
+    padding-left: 10px;
+    display: inline;
+    align-items: center;
+}
+
+#part{
+    font-size: large;
+    padding: 15px;
+    color: rgb(90, 88, 86);
+    font-weight: 600;
+    align-items: center;
+    width: 250px;
+    
+}
+
+nav{
+    display: flex;
+    border: solid black 1px;
+    border-radius: 15px;
+    padding: 30px;
+    margin: 20px;
+}
+
+img{
+    width: 40%;
+    height: 50%;
+    margin-left: 5%;
+}
+button:hover{
+    box-shadow: 5px 10px 18px #57fc54;
+}
+span{
+    color: rgb(69, 215, 50);
+}
+iframe{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+ #message{
+    text-align: center;
+    font-size: large;
+    color: rgb(61, 233, 52);
+    font-weight: 600;
+    margin: 20px;
+}
+section{
+    text-align: center;
+    font-size: large;
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+    margin: 20px;
+}
+#span{
+    color: black;
+    font-weight: 500;
+}
